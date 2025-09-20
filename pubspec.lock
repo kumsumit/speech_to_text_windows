@@ -158,10 +158,10 @@ packages:
     description:
       path: "."
       ref: HEAD
-      resolved-ref: "3db34ae66e3a7525d2d87746a7986fbe9468d987"
+      resolved-ref: "434538028abf821af85871c7c4e3fe9d718ef6e4"
       url: "https://github.com/kumsumit/speech_to_text_platform_interface.git"
     source: git
-    version: "2.3.0"
+    version: "2.4.0"
   stack_trace:
     dependency: transitive
     description:
@@ -219,5 +219,5 @@ packages:
     source: hosted
     version: "14.2.1"
 sdks:
-  dart: ">=3.8.1 <4.0.0"
-  flutter: ">=3.18.0-18.0.pre.54"
+  dart: ">=3.9.0 <4.0.0"
+  flutter: ">=3.35.0"

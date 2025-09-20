@@ -123,9 +123,9 @@
     },
     {
       "name": "speech_to_text_platform_interface",
-      "rootUri": "file:///Users/amitsharan/.pub-cache/git/speech_to_text_platform_interface-3db34ae66e3a7525d2d87746a7986fbe9468d987/",
+      "rootUri": "file:///Users/amitsharan/.pub-cache/git/speech_to_text_platform_interface-434538028abf821af85871c7c4e3fe9d718ef6e4/",
       "packageUri": "lib/",
-      "languageVersion": "3.7"
+      "languageVersion": "3.9"
     },
     {
       "name": "stack_trace",
@@ -173,7 +173,7 @@
       "name": "speech_to_text_windows",
       "rootUri": "../",
       "packageUri": "lib/",
-      "languageVersion": "3.0"
+      "languageVersion": "3.9"
     }
   ],
   "generator": "pub",

@@ -42,7 +42,7 @@
     },
     {
       "name": "speech_to_text_platform_interface",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "dependencies": [
         "flutter",
         "meta",
